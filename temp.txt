@@ -1,0 +1,110 @@
+        <h3>Carpaccio de Presa y Trufa - Primer plato - </h3>
+        <p>Finas láminas de ibérico, lascas de trufa negra y perlas de AOVE. </p>
+
+        <div class="alergenos-plato">
+          <span class="alergenos-link">Alérgenos y trazas</span>
+          <div class="alergenos-tooltip">
+            Alérgenos:
+            <div>Ninguno.</div>
+            <br>
+            Tranzas:
+            <div>Frutos de cáscara y lácteos.</div>
+
+          </div>
+        </div>
+      </div>
+
+      <span class="menu-precio">18,50€</span>
+    </div>
+
+
+    <div class="menu-item-linea">
+      <div class="menu-texto">
+        <h3>Burrata Ahumada y Pistacho - Segundo plato - </h3>
+        <p>Queso burrata al humo de encina, pesto de pistacho y crujiente de parmesano. </p>
+
+        <div class="alergenos-plato">
+          <span class="alergenos-link">Alérgenos y trazas</span>
+          <div class="alergenos-tooltip">
+            Alérgenos:
+            <div>Lácteos y Frutos de cáscara.</div>
+            <br>
+            Tranzas:
+            <div>Gluten.</div>
+
+          </div>
+        </div>
+      </div>
+
+      <span class="menu-precio">15,50€</span>
+    </div>
+
+    <div class="menu-item-linea">
+      <div class="menu-texto">
+        <h3>Alcachofas Confitadas a la Brasa - Tercer plato - </h3>
+        <p>Flores de alcachofa, escamas de sal Maldon y aceite de trufa blanca. </p>
+
+        <div class="alergenos-plato">
+          <span class="alergenos-link">Alérgenos y trazas</span>
+          <div class="alergenos-tooltip">
+            Alérgenos:
+            <div>Ninguno.</div>
+            <br>
+            Tranzas:
+            <div>Sésamo y mostaza</div>
+
+          </div>
+        </div>
+      </div>
+
+      <span class="menu-precio">14,00€</span>
+    </div>
+
+
+
+    <div class="menu-item-linea">
+      <div class="menu-texto">
+        <h3>Esfera de Maracuyá y Nieve de Coco - Postre - </h3>
+        <p>Domo de chocolate blanco relleno de mousse de fruta de la pasión, sobre tierra de coco tostado y perlas de mango cítrico. </p>
+
+        <div class="alergenos-plato">
+          <span class="alergenos-link">Alérgenos y trazas</span>
+          <div class="alergenos-tooltip">
+            Alérgenos:
+            <div> Lácteos, Huevos, Soja.</div>
+            <br>
+            Tranzas:
+            <div>Frutos de cáscara y Gluten.</div>
+
+          </div>
+        </div>
+      </div>
+
+      <span class="menu-precio">11,50 €</span>
+    </div>
+
+
+  </section>
+
+
+
+
+  <!-- ================= NOVEDADES ================= -->
+  <section id="novedades" class="content-section novedades">
+    <h2>Nuestras Novedades</h2>
+
+    <div class="novedades-grid">
+
+      <div class="novedad">
+        <div class="novedad-img">
+          <img src="../../public/assets/image/Gastronomia/Novedades/Novedad1.jpg" alt="Bosque de Chocolate y Cereza">
+        </div>
+
+        <div class="plato-info">
+          <h3>Bosque de Chocolate y Cereza</h3>
+          <span>12,50€</span>
+          <p>Árbol de chocolate amargo, cereza glaseada en espejo y tierra de cacao.</p>
+        </div>
+      </div>
+
+      <div class="novedad">

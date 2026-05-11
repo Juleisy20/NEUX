@@ -1,0 +1,24 @@
+version: '3.9'
+
+services:
+  web:
+    build: .
+    container_name: neux_web
+    ports:
+      - "80:80"
+    volumes:
+      - .:/var/www/html
+    environment:
+      - DOCKER_ENV=true  # Esto activa tu variable $isDocker en PHP
+    depends_on:
+      - db
+
+  db: # Cambiado de 'mysql' a 'db' para que tu PHP lo encuentre
+    image: mysql:8.0
+    container_name: neux_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: neux
+    ports:
+      - "3306:3306"
